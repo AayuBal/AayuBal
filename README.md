@@ -15,55 +15,61 @@
 
 <img src="assets/pixel-divider.svg" alt="" width="100%" />
 
-## 🕹️ 像素卡带图鉴
+## 🕹️ 精选造物图鉴
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AayuBal/windlab-trae">
-        <img src="assets/cartridges/01-windlab.svg" alt="风语 WindLab 卡带" width="100%" />
+        <img src="assets/cartridges/01-windlab.webp" alt="风语 WindLab：6MW 3D 风力发电机交互实验与 AI 故障诊断实训平台" width="100%" />
       </a>
-      <br />
-      <sub>2026 TRAE AI 全国大学生创造力大赛 · 6MW 3D 风电实训</sub>
+      <h3>🌬️ 风语 WindLab</h3>
+      <p>6MW 3D 风力发电机交互实验与 AI 故障诊断实训平台（2026 TRAE AI 全国大学生创造力大赛）。</p>
+      <p><code>React 19</code> <code>TypeScript</code> <code>Three.js</code></p>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AayuBal/tide-after">
-        <img src="assets/cartridges/02-tide-after.svg" alt="潮线之后 Tide After 卡带" width="100%" />
+        <img src="assets/cartridges/02-tide-after.webp" alt="潮线之后 Tide After：2D 等距像素海上木筏生存游戏" width="100%" />
       </a>
-      <br />
-      <sub>在被海洋淹没的世界里打捞、钓鱼与扩张木筏</sub>
+      <h3>🌊 潮线之后 · Tide After</h3>
+      <p>在被海洋淹没的世界里打捞漂浮物、钓鱼维生、搭建设施，一点点扩张自己的像素木筏。</p>
+      <p><code>TypeScript</code> <code>React</code> <code>SpacetimeDB</code></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AayuBal/today-dungeon-studio">
-        <img src="assets/cartridges/03-today-dungeon.svg" alt="今日副本工作室 卡带" width="100%" />
+        <img src="assets/cartridges/03-today-dungeon.webp" alt="今日副本工作室：AI 剧情短视频生产工作台" width="100%" />
       </a>
-      <br />
-      <sub>真实语音驱动的 AI 剧情短视频生产工作台</sub>
+      <h3>🎬 今日副本工作室</h3>
+      <p>把选题、脚本、分镜、批量生图、真实语音时间轴校准和剪映草稿接成一条创作流水线。</p>
+      <p><code>Python</code> <code>React</code> <code>AI 视频</code></p>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AayuBal/win-purify">
-        <img src="assets/cartridges/04-win-purify.svg" alt="Win-Purify 卡带" width="100%" />
+        <img src="assets/cartridges/04-win-purify.webp" alt="Win-Purify：Windows 极限减负与系统净化大师" width="100%" />
       </a>
-      <br />
-      <sub>C 盘极限回血、开机内存压制与开发资产安全清盘</sub>
+      <h3>🧹 Win-Purify 系统净化大师</h3>
+      <p>兼顾极速清理与白名单保护的 Windows 减负工具集 &amp; Agent Skill：C 盘回血与内存压制。</p>
+      <p><code>PowerShell</code> <code>Windows</code> <code>Agent Skill</code></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AayuBal/ayubal-douyin-transcribe">
-        <img src="assets/cartridges/05-douyin-transcribe.svg" alt="抖音离线语音转写 Skill 卡带" width="100%" />
+        <img src="assets/cartridges/05-douyin-transcribe.webp" alt="抖音短视频纯本地离线语音转写 Skill" width="100%" />
       </a>
-      <br />
-      <sub>跨 Claude Code / Codex / Antigravity 通用的本地离线转写工具</sub>
+      <h3>🎙️ 抖音离线语音转写 Skill</h3>
+      <p>零 API 费用！基于 SenseVoice 离线大模型高精度提取抖音逐字稿，跨主流智能体全兼容。</p>
+      <p><code>Python</code> <code>SenseVoice</code> <code>Playwright</code></p>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/AayuBal/cet-exams">
-        <img src="assets/cartridges/06-cet-exams.svg" alt="CET-4/6 真题平台 卡带" width="100%" />
+        <img src="assets/cartridges/06-cet-exams.webp" alt="CET-4/6 大学英语四六级真题在线练习平台" width="100%" />
       </a>
-      <br />
-      <sub>收录六年真题与音频 · <a href="https://cet-exams.vercel.app">在线体验 cet-exams.vercel.app</a></sub>
+      <h3>📝 CET-4/6 真题刷题平台</h3>
+      <p>收录 2019–2025 六年真题与听力，支持 PDF 手写标注、自动批改与错题本（<a href="https://cet-exams.vercel.app">在线体验</a>）。</p>
+      <p><code>React</code> <code>Vite</code> <code>react-pdf</code></p>
     </td>
   </tr>
 </table>
